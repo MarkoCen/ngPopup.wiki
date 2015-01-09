@@ -1,6 +1,6 @@
 #Welcome to the ngPopup wiki!
 
 ###API
-* Options
+* [Options](https://github.com/MarkoCen/ngPopup/wiki/API-:-Options)
 * Methods
 * Example
