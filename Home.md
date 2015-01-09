@@ -1,1 +1,6 @@
-Welcome to the ngPopup wiki!
+#Welcome to the ngPopup wiki!
+
+###API
+* Options
+* Methods
+* Example
