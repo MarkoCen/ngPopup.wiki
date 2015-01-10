@@ -20,6 +20,7 @@ Before using ngPopup, option must be defined in controller:
             title : "",
             modal : false,
             pinned : false,
+            isShow : true,
             onOpen : function(){},
             onClose  : function(){},
             onDragStart : function(){},
@@ -66,6 +67,10 @@ Determine if dialog is modal or modeless
 ####`pinned`  
 Type: boolean  
 If pinned set to true, dialog would be have fixed position  
+####`isShow`  
+Type: boolean  
+isShow is used to control dialog show/off, it supports two-way binding, actually `open()` and `close()` method  
+just toggle this property  
 ####`onOpen`  
 Type: function  
 Specify the callback function on dialog opening  
