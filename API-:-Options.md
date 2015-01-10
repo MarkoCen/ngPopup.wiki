@@ -57,7 +57,7 @@ Type: boolean
 Determine if dialog is draggable  
 ####`title`  
 Type: string  
-Set dialog title  
+Set dialog title, title property supports two-way binding  
 ####`position`  
 Type: object  
 Set dialog position by `top` and `left` properties, ngPopup supports position data two-way binding.  
