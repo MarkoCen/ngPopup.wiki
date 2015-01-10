@@ -18,7 +18,6 @@ Before using ngPopup, option must be defined in controller:
                 left : 100
             },
             title : "",
-            modal : false,
             pinned : false,
             isShow : true,
             onOpen : function(){},
@@ -63,7 +62,7 @@ Type: object
 Set dialog position by `top` and `left` properties, ngPopup supports position data two-way binding.  
 ####`modal`  
 Type: boolean  
-Determine if dialog is modal or modeless  
+Determine if dialog is modal or modeless, this feature currently is not available    
 ####`pinned`  
 Type: boolean  
 If pinned set to true, dialog would be have fixed position  
