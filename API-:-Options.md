@@ -18,6 +18,7 @@ Before using ngPopup, option must be defined in controller:
                 left : 100
             },
             title : "",
+            hasTitleBar : true,  
             pinned : false,
             isShow : true,
             onOpen : function(){},
@@ -33,13 +34,15 @@ Type: string
 Used to define dialog's name, this property MUST BE SET in option. Then you can call dialog methods by `$scope.modelName.methodName(args)`
 
 ####`width`   
-Type: number   
+Type: number or string   
 Set dialog's width (default 500), ngPopup supports width data two-way binding, you can do some thing like:  
 `<input ng-model="ngPopupOptions.width">` or  
 `$scope.ngPopupOptions.width = $scope.value`  
+if you want to use percentage width, just pass a percentage string into it, like `width = "30%"`  
 ####`height`  
-Type: number  
+Type: number or string  
 Set dialog's height (default 500), ngPopup also supports height data two-way binding  
+if you want to use percentage height, just pass a percentage string into it, like `height = "30%"`  
 ####`template`  
 Type: string  
 HTML markup string, would be compiled by `$compile()`, as the contents of dialog   
@@ -57,9 +60,14 @@ Determine if dialog is draggable
 ####`title`  
 Type: string  
 Set dialog title, title property supports two-way binding  
+####`hasTitleBar`  
+Type: boolean  
+Determine if dialog has a title bar. this property supports angular two-way binding.  
+it is useful when you want to create a modal or popup dialog without a title bar on it  
 ####`position`  
 Type: object  
 Set dialog position by `top` and `left` properties, ngPopup supports position data two-way binding.  
+position is not accept percentage value.  
 ####`modal`  
 Type: boolean  
 Determine if dialog is modal or modeless, this feature currently is not available    
