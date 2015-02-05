@@ -49,7 +49,7 @@ HTML markup string, would be compiled by `$compile()`, as the contents of dialog
 If you set `template` and `templateUrl` properties at same time, both HTML markup would be compiled into dialog, templateUrl contents would be inserted after template contents. 
 ####`templateUrl`  
 Type: string  
-This is similar to template but the template is loaded from the specified URL, SYNCHRONOUSLY  
+This is similar to template but the template is loaded from the specified URL asynchronously,
 If you set `template` and `templateUrl` properties at same time, both HTML markup would be compiled into dialog, templateUrl contents would be inserted after template contents.  
 ####`resizable`  
 Type: boolean  
