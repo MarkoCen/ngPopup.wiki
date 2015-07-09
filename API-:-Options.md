@@ -44,7 +44,7 @@ if you want to use percentage, just pass a percentage string into it, like `widt
 
 ####`height`  
 Type: number or string  
-Set dialog's height (default 500), ngPopup also support `height` two-way binding  
+Set dialog's height (default 100), ngPopup also support `height` two-way binding  
 if you want to use percentage, just pass a percentage string into it, like `height = "30%"`  
 ####`template`  
 Type: string  
